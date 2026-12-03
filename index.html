@@ -3,33 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume - Francisco Neto</title>
+    <title>Currículo - Francisco Neto</title>
     <style>
         body {
             font-family: Arial, sans-serif;
-            line-height: 1.2;
+            line-height: 1.3;
             color: #000;
             font-size: 10pt;
-
             max-width: 768px;
             width: 100%;
             margin: 0 auto;
+            padding: 20px;
+            box-sizing: border-box;
         }
 
         .header {
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
 
         .name {
             font-size: 18pt;
             font-weight: bold;
-            margin-bottom: 5px;
+            margin-bottom: 2px;
+        }
+
+        .headline {
+            font-size: 10.5pt;
+            color: #333;
+            margin-bottom: 6px;
         }
 
         .contact-info {
             display: flex;
             justify-content: space-between;
-            font-size: 10pt;
+            font-size: 9.5pt;
         }
 
         .contact-info a {
@@ -38,11 +45,53 @@
         }
 
         h2 {
-            font-size: 14pt;
+            font-size: 12pt;
+            text-transform: uppercase;
             border-bottom: 1px solid #000;
-            margin-top: 15px;
-            margin-bottom: 5px;
+            margin-top: 14px;
+            margin-bottom: 6px;
+            padding-bottom: 2px;
             font-weight: bold;
+        }
+
+        .summary {
+            text-align: left;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .experience-item {
+            margin-bottom: 10px;
+        }
+
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 6px;
+        }
+
+        .experience-header span:first-child {
+            font-weight: bold;
+        }
+
+        .job-title {
+            font-style: italic;
+            margin-bottom: 4px;
+        }
+
+        .context {
+            margin: 3px 0 5px 0;
+            color: #222;
+        }
+
+        ul {
+            margin-top: 4px;
+            margin-bottom: 6px;
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 3px;
         }
 
         .skills-list {
@@ -52,63 +101,27 @@
         }
 
         .skills-list li {
-            margin-bottom: 2px;
+            margin-bottom: 3px;
         }
 
         .skills-list strong {
             display: inline-block;
-            width: 150px;
-        }
-
-        .summary {
-            text-align: justify;
-            margin-top: 0;
-            padding-top: 0;
-            margin-bottom: 15px;
-        }
-
-        .experience-header {
-            display: flex;
-            justify-content: space-between;
-            margin-top: 10px;
-        }
-
-        .experience-header span:not(:last-child) {
-            font-weight: bold;
-        }
-
-        .job-title {
-            font-style: italic;
-            font-weight: normal;
-            margin-bottom: 5px;
-        }
-
-        ul {
-            margin-top: 5px;
-            padding-left: 20px;
-        }
-
-        li {
-            margin-bottom: 3px;
-        }
-
-        .context {
-            margin-top: 5px;
-            text-align: justify;
+            width: 165px;
         }
 
         .education-item {
             display: flex;
             justify-content: space-between;
-            margin-top: 5px;
+            margin-top: 4px;
         }
 
         .degree {
             font-style: italic;
         }
 
-        .education {
-            padding-left: 20px;
+        .education-desc {
+            margin-top: 4px;
+            font-size: 9.5pt;
         }
     </style>
 </head>
@@ -116,76 +129,75 @@
 
     <div class="header">
         <div class="name">Francisco Neto</div>
+        <div class="headline">Software Engineer | Python, Django & FastAPI | PostgreSQL & Docker</div>
         <div class="contact-info">
             <div>
-                LinkedIn: <a href="https://www.linkedin.com/in/francisco-neto-47729a183">www.linkedin.com/in/francisco-neto-47729a183</a><br>
-                GitHub: <a href="https://github.com/vieirafrancisco">https://github.com/vieirafrancisco</a>
+                LinkedIn: <a href="https://www.linkedin.com/in/francisco-neto-47729a183">linkedin.com/in/francisco-neto-47729a183</a><br>
+                GitHub: <a href="https://github.com/vieirafrancisco">github.com/vieirafrancisco</a>
             </div>
             <div style="text-align: right;">
-                Email: vieirafrancisco.dev@gmail.com<br>
-                Phone: +5582999504236
+                E-mail: vieirafrancisco.dev@gmail.com<br>
+                Telefone: +5582999504236
             </div>
         </div>
     </div>
 
-    <h2>Skills</h2>
-    <ul class="skills-list">
-        <li><strong>• Languages:</strong> Python, JavaScript, Java, C++, C#</li>
-        <li><strong>• Frameworks:</strong> Django, Flask, FastAPI, Vue.js, React.js</li>
-        <li><strong>• Databases:</strong> PostgreSQL, MongoDB, SQLite, Redis</li>
-        <li><strong>• Cloud:</strong> AWS, AWS Lambda, AWS EC2, AWS S3</li>
-        <li><strong>• Devops:</strong> Docker, Docker Compose, CI/CD, Terraform</li>
-        <li><strong>• Web Development:</strong> REST APIs, GraphQL, HTML/CSS, JWT</li>
-    </ul>
-
-    <h2>Summary</h2>
+    <h2>Resumo Profissional</h2>
     <p class="summary">
-        I have experience in a fintech focused on real estate credit, working with Python, Django, Flask, FastAPI, and Django REST Framework to build robust backend solutions. I have developed financial calculation tools, contract generation workflows, and contributed to AI-driven systems. I work with PostgreSQL, MongoDB, Redis, and integrate REST & GraphQL APIs, Stripe, and Slack. I prioritize code quality, testing, CI/CD, and best practices like Clean Code, database migrations, and task queues with Celery. I am committed to delivering high-quality and secure solutions, always paying attention to details. I work well in collaborative environments, where I actively engage with team members to share insights and promote an environment of shared learning and collective advancement, supporting and learning from colleagues to achieve shared goals. I am proactive in solving challenges, adapt quickly to changing requirements, and communicate clearly to ensure efficient delivery.
+        Desenvolvedor de Software Backend com experiência prática em Python (Django, Django REST Framework, Flask e FastAPI), bancos relacionais e não relacionais, APIs e automação de processos no setor de crédito imobiliário e financeiro. Atuo com autonomia na entrega de funcionalidades, integrações e melhorias operacionais, com foco em código limpo, testável e modelagem alinhada ao domínio do negócio (DDD). Atualmente aprofundando conhecimentos práticos em Engenharia de IA, arquitetura de software, segurança de aplicações e Go.
     </p>
 
-    <h2>Experiences</h2>
+    <h2>Experiência Profissional</h2>
 
     <div class="experience-item">
         <div class="experience-header">
-            <span>Volpi</span>
-            <span>Jan 2023 - Present</span>
+            <span>Volpi.tech</span>
+            <span>Jan 2023 – Atual</span>
         </div>
         <div class="job-title">Software Engineer</div>
-        <ul class="achievements-list">
-            <ul>
-                <li>Executed performance improvements on the file upload page <strong>measured by a 2x faster processing speed</strong> using parallel calls to an external AI service.</li>
-                <li>Contributed to the proposal replication feature <strong>measured by over 90% reduction in operational time</strong> using logic to select and merge proposals.</li>
-                <li>Orchestrated validation locks prior to contract signature <strong>measured by 4+ critical fields safeguarded</strong> using direct data verification against existing contract information.</li>
-            </ul>
-            <li><strong>Context:</strong> At Volpi.tech, a fintech specializing in real estate financing, I worked as a Software Engineer automating key processes. I was part of a squad dedicated to contract generation, developing microservices with Python and Flask while actively contributing to team tasks and collaboration. I developed a microservice for the Credit Information System (SCR), contributing to system modularization and scalability, implemented critical alerts in the internal system prior to contract generation, reducing errors and improving data reliability, integrated the system with Slack, enhancing communication and streamlining internal workflows and contributed to exploratory studies for a calculation engine to centralize financial rules and improve payment flows.</li>
+        <p class="context">Atuação em squad voltada à geração e formalização de contratos em fintech de crédito imobiliário, com foco em automação de fluxos, validações de dados e melhoria de rotinas internas.</p>
+        <ul>
+            <li><strong>Replicação de propostas:</strong> Desenvolvi a lógica de seleção e mesclagem de dados para replicação automatizada de propostas, eliminando o preenchimento manual e agilizando a rotina operacional do time.</li>
+            <li><strong>Confiabilidade e prevenção de erros:</strong> Implementei validações e travas de verificação de campos críticos antes da assinatura de contratos, comparando informações contra registros existentes para evitar inconsistências.</li>
+            <li><strong>Performance e integração com IA:</strong> Participei das melhorias de desempenho na página de upload de arquivos, contribuindo na implementação de chamadas paralelas para um serviço externo de Inteligência Artificial.</li>
+            <li><strong>Alertas e automação interna:</strong> Integrei fluxos internos com o Slack para disparo de alertas críticos em tempo real, agilizando a resolução de pendências antes da emissão de contratos.</li>
         </ul>
     </div>
 
     <div class="experience-item">
         <div class="experience-header">
-            <span>Volpi</span>
-            <span>Jul 2021 - Jan 2023</span>
+            <span>Volpi.tech</span>
+            <span>Jul 2021 – Jan 2023</span>
         </div>
         <div class="job-title">Junior Software Engineer</div>
-        <ul class="achievements-list">
-            <ul>
-                <li>Facilitated lead acquisition <strong>measured by 2x increased chances of retaining lead data</strong> using real-time alerts through Slack integration.</li>
-                <li>Enabled leadership autonomy in creating simulators <strong>measured by a 99% reduction in developer dependency</strong> using a React-based whitelabel page.</li>
-            </ul>
-            <li><strong>Context:</strong> I worked on a project to develop a real estate financing simulator, customized to meet the company's specific conditions. The goal was to eliminate spreadsheet usage by integrating the simulator into the company's website using React and internal platform using Python/Django. This drastically reduced simulation creation time and empowered clients to generate their own simulations. I automated the generation of financial simulations, improving efficiency and reducing manual effort, developed APIs for custom simulators for partner real estate developers, created an interface for viewing the full simulation payment flow and implemented endpoints to save simulation data and notify the sales team via Slack.</li>
+        <p class="context">Atuação no desenvolvimento de simulador de financiamento imobiliário, automatizando rotinas antes feitas em planilhas para clientes e incorporadoras parceiras.</p>
+        <ul>
+            <li><strong>Simulador whitelabel:</strong> Criei uma página de simulação whitelabel em React conectada a APIs em Python/Django, reduzindo a necessidade de alterações manuais pelo time técnico para novos simuladores.</li>
+            <li><strong>Captação de leads:</strong> Implementei alertas em tempo real via Slack a partir do salvamento de simulações, apoiando a retenção de leads comerciais.</li>
+            <li><strong>APIs financeiras:</strong> Desenvolvi APIs REST para cálculos financeiros, visualização de fluxo de pagamento e simuladores sob medida para incorporadoras parceiras.</li>
         </ul>
     </div>
 
-    <h2>Education</h2>
-    <div class="education">
-        <div class="education-item">
-            <strong>Universidade Federal de Alagoas</strong>
-            <span>Bachelor's degree</span>
-        </div>
-        <div class="education-item">
-            <span class="degree">Computer Science</span>
-            <span>Jul 2017 - Jan 2022</span>
-        </div>
+    <h2>Habilidades Técnicas</h2>
+    <ul class="skills-list">
+        <li><strong>• Backend & APIs:</strong> Python, Django, Django REST Framework (DRF), Flask, FastAPI, REST, GraphQL</li>
+        <li><strong>• Bancos de Dados & Cache:</strong> PostgreSQL, MySQL, MongoDB, Redis</li>
+        <li><strong>• Infraestrutura & Qualidade:</strong> Docker, PaaS, Git, Linux, CI/CD, Pytest, AWS (S3)</li>
+        <li><strong>• Frontend (Apoio):</strong> JavaScript, React, Vue.js, HTML/CSS</li>
+        <li><strong>• Em Evolução:</strong> Engenharia de IA, Arquitetura de Software (DDD / Clean Architecture), Segurança, Go</li>
+    </ul>
+
+    <h2>Formação Acadêmica</h2>
+    <div class="education-item">
+        <strong>Universidade Federal de Alagoas (UFAL)</strong>
+        <span>Jul 2017 – Jan 2022</span>
     </div>
+    <div class="education-item">
+        <span class="degree">Bacharelado em Ciência da Computação</span>
+    </div>
+    <p class="education-desc">
+        Membro ativo do Laboratório de Inteligência Computacional (LICA), com experiência prática em pesquisa e projetos de machine learning, ciência de dados, algoritmos, estruturas de dados e programação competitiva.
+    </p>
+
 </body>
 </html>
